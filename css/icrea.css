@@ -97,12 +97,12 @@ section{position:relative}
 /* secuencia oscura */
 .oscuro{background:var(--navy);color:#fff}
 .oscuro h2,.oscuro h3{color:#fff}
-.manifiesto{padding:clamp(100px,14vw,200px) 0}
-.manifiesto p{font-family:var(--t);font-weight:400;font-size:clamp(30px,4.4vw,70px);line-height:1.12;letter-spacing:-.035em;max-width:1180px}
+.manifiesto{padding:clamp(50px,7vw,100px) 0;position:relative;overflow:hidden}
+.manifiesto p{font-family:var(--t);font-weight:400;font-size:clamp(22px,2.3vw,36px);line-height:1.2;letter-spacing:-.025em;max-width:880px}
 .manifiesto p .p{opacity:.22;transition:opacity .4s}
 .manifiesto p .p.on{opacity:1}
 .manifiesto p .p.amarillo.on{color:var(--sol)}
-.manifiesto .arcos-fondo{position:absolute;right:-12vw;bottom:-18vw;width:56vw;max-width:820px;opacity:.16;pointer-events:none}
+.manifiesto .arcos-fondo{position:absolute;right:-8vw;bottom:-14vw;width:34vw;max-width:520px;opacity:.16;pointer-events:none}
 
 /* banda de fotos */
 .banda{display:grid;grid-template-columns:1.25fr .8fr 1fr;gap:clamp(10px,1.4vw,20px);align-items:end}
