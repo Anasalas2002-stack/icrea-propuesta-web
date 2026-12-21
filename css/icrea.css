@@ -165,9 +165,9 @@ section{position:relative}
 .fase-nav a[aria-current=page]{color:var(--navy);border-color:var(--sol)}
 .lista-servicios{border-top:1px solid var(--linea)}
 .servicio{border-bottom:1px solid var(--linea)}
-.servicio summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 32px;gap:20px;align-items:center;padding:26px 0}
+.servicio summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 32px;gap:20px;align-items:center;padding:18px 0}
 .servicio summary::-webkit-details-marker{display:none}
-.servicio h3{font-size:clamp(21px,1.9vw,28px);letter-spacing:-.02em;font-weight:500}
+.servicio h3{font-size:clamp(17px,1.3vw,20px);letter-spacing:-.02em;font-weight:500}
 .servicio .mas{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--navy);position:relative;transition:background .25s,transform .3s}
 .servicio .mas::before,.servicio .mas::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--navy);transform:translate(-50%,-50%)}
 .servicio .mas::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
@@ -324,3 +324,8 @@ form.formulario{display:grid;gap:18px;background:#fff;padding:clamp(24px,3.4vw,4
 .fase-nav a .arco{width:52px;height:33px;opacity:.7;transition:opacity .25s}
 .fase-nav a:hover .arco,.fase-nav a[aria-current] .arco{opacity:1}
 @media (max-width:980px){.fase-nav a .arco{width:40px;height:25px}}
+/* cabecera de las páginas de fase, más compacta */
+.cabeza-fase{padding:clamp(108px,11vw,140px) 0 28px}
+.cabeza-fase .miga{margin-bottom:14px}
+.cabeza.cabeza-fase h1{font-size:clamp(38px,4.4vw,68px)}
+.cabeza-fase .lead{font-size:clamp(16px,1.15vw,19px);margin-top:16px;max-width:680px}
