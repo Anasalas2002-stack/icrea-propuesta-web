@@ -320,3 +320,7 @@ form.formulario{display:grid;gap:18px;background:#fff;padding:clamp(24px,3.4vw,4
 /* inicio: menos aire entre clientes y formación */
 .bloque-clientes{padding-bottom:clamp(20px,2.4vw,36px)}
 .bloque-clientes + .bloque{padding-top:clamp(40px,5vw,72px)}
+.fase-nav a{display:inline-flex;flex-direction:column;align-items:center;gap:6px;padding-top:14px}
+.fase-nav a .arco{width:52px;height:33px;opacity:.7;transition:opacity .25s}
+.fase-nav a:hover .arco,.fase-nav a[aria-current] .arco{opacity:1}
+@media (max-width:980px){.fase-nav a .arco{width:40px;height:25px}}
