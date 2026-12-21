@@ -331,3 +331,24 @@ form.formulario{display:grid;gap:18px;background:#fff;padding:clamp(24px,3.4vw,4
 .cabeza-fase .lead{font-size:clamp(16px,1.15vw,19px);margin-top:16px;max-width:680px}
 .nota-gw{max-width:340px;margin-top:14px;padding-top:12px;border-top:1px solid var(--linea);font-size:13px;line-height:1.5;color:var(--gris)}
 .nota-gw strong{color:var(--navy);font-weight:600}
+/* inicio: secciones con más aire para que no se sienta tanta información */
+body:has(section.hero) .bloque{padding:clamp(96px,11vw,170px) 0}
+body:has(section.hero) .bloque-clientes{padding-top:0;padding-bottom:clamp(20px,2.4vw,36px)}
+body:has(section.hero) .bloque-clientes + .bloque{padding-top:clamp(60px,6vw,96px)}
+body:has(section.hero) .cierre{padding:clamp(100px,11vw,170px) 0}
+/* inicio: la sección del +2 GW, más grande */
+body:has(section.hero) .bloque-intro{min-height:88vh;min-height:88svh;display:flex;align-items:center;padding:clamp(100px,12vw,180px) 0}
+.bloque-intro .envoltura{width:100%}
+.bloque-intro .intro{align-items:center}
+.bloque-intro .intro .cifra{font-size:clamp(96px,13vw,210px)}
+.bloque-intro .intro .cifra-pie{font-size:clamp(16px,1.2vw,19px);max-width:420px}
+.bloque-intro .lead{font-size:clamp(20px,1.75vw,28px);line-height:1.4}
+.bloque-intro .intro .lead + p{font-size:clamp(15px,1.05vw,17px);margin-top:26px}
+.bloque-intro .nota-gw{max-width:400px}
+/* inicio: «Conocemos el territorio» más alta y fotos de la banda con la misma altura */
+.bloque-territorio .dupla{align-items:center}
+.bloque-territorio .dupla .foto{min-height:clamp(420px,44vw,640px)}
+.bloque-territorio .lead{font-size:clamp(18px,1.45vw,23px)}
+.banda{align-items:stretch}
+.banda figure,.banda figure:nth-child(1),.banda figure:nth-child(2),.banda figure:nth-child(3){aspect-ratio:auto;height:clamp(240px,28vw,420px)}
+@media (max-width:980px){.banda figure,.banda figure:nth-child(1),.banda figure:nth-child(2),.banda figure:nth-child(3){height:clamp(180px,42vw,300px)}}
