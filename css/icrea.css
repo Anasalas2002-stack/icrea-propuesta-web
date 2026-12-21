@@ -329,3 +329,5 @@ form.formulario{display:grid;gap:18px;background:#fff;padding:clamp(24px,3.4vw,4
 .cabeza-fase .miga{margin-bottom:14px}
 .cabeza.cabeza-fase h1{font-size:clamp(38px,4.4vw,68px)}
 .cabeza-fase .lead{font-size:clamp(16px,1.15vw,19px);margin-top:16px;max-width:680px}
+.nota-gw{max-width:340px;margin-top:14px;padding-top:12px;border-top:1px solid var(--linea);font-size:13px;line-height:1.5;color:var(--gris)}
+.nota-gw strong{color:var(--navy);font-weight:600}
