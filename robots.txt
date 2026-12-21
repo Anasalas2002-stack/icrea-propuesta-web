@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ingenieriacreativa.com.co/sitemap.xml
